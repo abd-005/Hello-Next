@@ -1,10 +1,11 @@
+import Title from '@/components/Title';
 import React from 'react';
 
 const Login = () => {
     return (
-        <div>
-            This is Login page
-        </div>
+        <Title>
+            Welcome to Login
+        </Title>
     );
 };
 
